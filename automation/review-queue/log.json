@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "The current title is generic; adding specific product categories and the brand name 'Nude by Crystal' improves search visibility and click-through for product queries.",
     "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adding 'lip blushing specialist' and 'Varsity Lakes' to the meta description improves keyword coverage, using wording already present on the page.",
+    "category": "meta_copy"
   }
 ]
