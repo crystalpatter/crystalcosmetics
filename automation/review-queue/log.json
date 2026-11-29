@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Replace generic shop title with keyword-rich title mentioning product categories and the Nude by Crystal brand for improved search visibility.",
     "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers beauty spot tattoos but the hero subtitle only mentions lip blush and powder brows; this aligns the subtitle with the actual service list below.",
+    "category": "service_copy"
   }
 ]
