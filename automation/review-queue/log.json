@@ -13,5 +13,10 @@
     "file": "about.html",
     "reason": "Adds 'lip blushing specialist' and 'Varsity Lakes' to the meta description using wording already on the page (role tags and hero text).",
     "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now lists Beauty Spot Cosmetic Tattoo as a service with pricing, but the hero subtitle only mentions lip blush and powder brows — adding beauty spots keeps the subtitle accurate.",
+    "category": "service_copy"
   }
 ]
