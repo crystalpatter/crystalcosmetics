@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta title and description with location and service keywords already used on the page to improve search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Richer meta title and description using brand name and product terms already on the page to improve click-through from search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding high-intent keywords already present on the page into the meta title and description to improve organic visibility for blog content.",
+    "category": "meta_copy"
+  }
+]
