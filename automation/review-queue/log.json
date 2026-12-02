@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Title is very generic ('Shop'); adding the brand name 'Nude by Crystal' and product categories improves SEO relevance and SERP click-through.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Adds the studio location to the hero paragraph for local SEO reinforcement without changing the tone.",
+    "category": "service_copy"
   }
 ]
