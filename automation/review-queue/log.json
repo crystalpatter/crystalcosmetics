@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "More descriptive title tag with key service terms, and an expanded meta description to improve CTR for branded/about queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Appending 'All levels welcome' (wording already used on the index.html course card) to the meta description to reassure prospective trainees and improve click-through.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Title is very generic ('Shop'); adding the brand name 'Nude by Crystal' and product categories improves SEO relevance and SERP click-through.",
+    "category": "meta_copy"
+  }
+]
