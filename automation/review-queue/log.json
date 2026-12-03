@@ -1,0 +1,17 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Adds 'before & after' and 'FAQs' to the meta description to better match common search queries and improve CTR for the homepage.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adds 'lip blushing specialist' and 'Varsity Lakes' to the About page meta description for richer keyword coverage and local relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Replaces the vague 'this skill to your books' with the clearer, keyword-rich 'lip blushing to your service menu' to better resonate with prospective trainees.",
+    "category": "service_copy"
+  }
+]
