@@ -23,5 +23,10 @@
     "file": "training/index.html",
     "reason": "Appending 'All levels welcome' (wording already used on the index.html course card) may encourage clicks from beginners researching training.",
     "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "More descriptive title including the brand name 'Nude by Crystal' and product categories already mentioned on the page.",
+    "category": "meta_copy"
   }
 ]
