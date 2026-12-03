@@ -1,0 +1,32 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Adds 'before & after' and 'FAQs' to the meta description to better match common search queries and improve CTR for the homepage.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adds 'lip blushing specialist' and 'Varsity Lakes' to the About page meta description for richer keyword coverage and local relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Replaces the vague 'this skill to your books' with the clearer, keyword-rich 'lip blushing to your service menu' to better resonate with prospective trainees.",
+    "category": "service_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adding the service specialism and suburb to the title tag improves keyword relevance for local search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Appending 'All levels welcome' (wording already used on the index.html course card) may encourage clicks from beginners researching training.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "More descriptive title including the brand name 'Nude by Crystal' and product categories already mentioned on the page.",
+    "category": "meta_copy"
+  }
+]
