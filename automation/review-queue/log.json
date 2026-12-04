@@ -13,5 +13,15 @@
     "file": "training/index.html",
     "reason": "Surface both course formats and prices earlier in the training page copy so visitors immediately understand their options without scrolling.",
     "category": "service_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Blog index meta title/description are generic; updated copy targets actual blog topics (lip blushing reviews, cosmetic tattoo guides) already listed on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Shop meta title is generic ('Shop'); updated version includes brand name 'Nude by Crystal' and shipping detail already stated on the page.",
+    "category": "meta_copy"
   }
 ]
