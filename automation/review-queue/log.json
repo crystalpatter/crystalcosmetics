@@ -23,5 +23,10 @@
     "file": "shop/index.html",
     "reason": "Shop meta title is generic ('Shop'); updated version includes brand name 'Nude by Crystal' and shipping detail already stated on the page.",
     "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers a Beauty Spot Cosmetic Tattoo service but the hero subtitle only mentions lip blush and powder brows.",
+    "category": "service_copy"
   }
 ]
