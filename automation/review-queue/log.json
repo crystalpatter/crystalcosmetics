@@ -1,0 +1,17 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Strengthen the homepage meta description with specific price anchor and 'before & after' language to improve CTR in search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Add 'lip blushing specialist' and 'Varsity Lakes' to the About page meta description for better keyword coverage and local SEO.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Surface both course formats and prices earlier in the training page copy so visitors immediately understand their options without scrolling.",
+    "category": "service_copy"
+  }
+]
