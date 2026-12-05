@@ -18,5 +18,10 @@
     "file": "blog/index.html",
     "reason": "Blog index title and meta description are very generic; adding specific topic keywords improves organic search visibility.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Clarify the hero CTA to set a more specific expectation (before/after photos) which may improve click-through.",
+    "category": "cta_copy"
   }
 ]
