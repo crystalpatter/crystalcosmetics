@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding service-relevant keywords to the title tag improves search visibility for people researching the artist behind the studio.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description with terms already used on the page (lip blushing specialist, Varsity Lakes) to improve click-through from search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Current title is generic; adding product categories and the brand name 'Nude by Crystal' (both already on the page) improves search relevance.",
+    "category": "meta_copy"
+  }
+]
