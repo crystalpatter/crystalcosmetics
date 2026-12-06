@@ -18,5 +18,10 @@
     "file": "training/index.html",
     "reason": "Appending 'All levels welcome' (wording from the 1:1 course card on the same site) to reassure prospective trainees and improve relevance for beginner-focused searches.",
     "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Meta description now includes the brand name 'Nude by Crystal' and additional product categories already listed on the page, improving search relevance.",
+    "category": "meta_copy"
   }
 ]
