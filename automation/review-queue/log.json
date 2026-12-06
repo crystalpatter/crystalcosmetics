@@ -13,5 +13,10 @@
     "file": "about.html",
     "reason": "Expanding the meta description with key services, location and training adds searcher-relevant detail and may improve CTR.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Appending 'All levels welcome' (wording from the 1:1 course card on the same site) to reassure prospective trainees and improve relevance for beginner-focused searches.",
+    "category": "meta_copy"
   }
 ]
