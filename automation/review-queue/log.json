@@ -18,5 +18,10 @@
     "file": "shop/index.html",
     "reason": "Expanded meta description that names the brand line, mentions aftercare and shipping to improve click-through from search.",
     "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "More keyword-rich title and description to capture informational search traffic for lip blush and cosmetic tattoo topics.",
+    "category": "meta_copy"
   }
 ]
