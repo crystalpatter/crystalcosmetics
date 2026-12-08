@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "More descriptive title tag incorporating the artist role and suburb for local SEO relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expand the meta description with key service terms and suburb for improved search snippet relevance and click-through.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and product categories in the title tag for search visibility.",
+    "category": "meta_copy"
+  }
+]
