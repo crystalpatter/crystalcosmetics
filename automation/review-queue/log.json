@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Adds product categories and the brand name 'Nude by Crystal' to the shop page title for improved search relevance.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Append 'All levels welcome' (wording already used on the page's course card) to the meta description for a stronger search snippet.",
+    "category": "meta_copy"
   }
 ]
