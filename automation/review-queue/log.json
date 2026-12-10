@@ -13,5 +13,15 @@
     "file": "index.html",
     "reason": "Changing 'Results' to 'Before/Afters' in the hero CTA better signals what the user will see on click and differentiates it from the other CTA button.",
     "category": "cta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding service-specific keywords to the blog index meta title and description to capture informational search queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding 'Lip Blushing Courses' to the title and 'All levels welcome' to the description mirrors on-page wording and targets prospective trainee searches.",
+    "category": "meta_copy"
   }
 ]
