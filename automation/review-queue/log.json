@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding the keywords 'Cosmetic Tattoo Artist & Trainer' to the About page title improves SEO relevance for prospective clients and trainees searching those terms.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description adds 'lip blushing specialist' and 'Varsity Lakes' for better local SEO, and gives searchers a more compelling preview of the page content.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing 'Results' to 'Before/Afters' in the hero CTA better signals what the user will see on click and differentiates it from the other CTA button.",
+    "category": "cta_copy"
+  }
+]
