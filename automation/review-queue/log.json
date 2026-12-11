@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Title and meta description are thin; adding service keywords and location for better search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Blog index meta title and description are generic; adding specific topics improves click-through from search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and richer keywords to the shop meta for search and brand consistency.",
+    "category": "meta_copy"
+  }
+]
