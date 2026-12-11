@@ -18,5 +18,10 @@
     "file": "services/cosmetic-tattooing.html",
     "reason": "The page now lists Beauty Spot Cosmetic Tattoo as a service with pricing, but the hero subtitle doesn't mention it; adding it keeps the intro consistent with the page content.",
     "category": "service_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adds 'lip tattooing masterclass' (the actual course name on the page) and 'All levels welcome' (from the course card copy) for richer keyword matching.",
+    "category": "meta_copy"
   }
 ]
