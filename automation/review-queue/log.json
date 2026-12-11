@@ -1,0 +1,27 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Title and meta description are thin; adding service keywords and location for better search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Blog index meta title and description are generic; adding specific topics improves click-through from search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and richer keywords to the shop meta for search and brand consistency.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now lists Beauty Spot Cosmetic Tattoo as a service with pricing, but the hero subtitle doesn't mention it; adding it keeps the intro consistent with the page content.",
+    "category": "service_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adds 'lip tattooing masterclass' (the actual course name on the page) and 'All levels welcome' (from the course card copy) for richer keyword matching.",
+    "category": "meta_copy"
+  }
+]
