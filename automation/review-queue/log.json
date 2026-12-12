@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Leading with the brand name improves recognition in SERPs and browser tabs, while keeping all existing keywords.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adding role keywords already on the page (cosmetic tattoo artist, trainer) gives the title more search relevance for training-related queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description with terms already on the page (lip blushing specialist, Varsity Lakes, one artist every appointment) improves CTR and keyword coverage.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Expanded meta description that names the brand line, mentions aftercare and shipping to improve click-through from search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "More keyword-rich title and description to capture informational search traffic for lip blush and cosmetic tattoo topics.",
+    "category": "meta_copy"
+  }
+]
