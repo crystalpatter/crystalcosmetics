@@ -1,0 +1,32 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Strengthen the homepage meta description with specific price anchor and 'before & after' language to improve CTR in search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Add 'lip blushing specialist' and 'Varsity Lakes' to the About page meta description for better keyword coverage and local SEO.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Surface both course formats and prices earlier in the training page copy so visitors immediately understand their options without scrolling.",
+    "category": "service_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Blog index meta title/description are generic; updated copy targets actual blog topics (lip blushing reviews, cosmetic tattoo guides) already listed on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Shop meta title is generic ('Shop'); updated version includes brand name 'Nude by Crystal' and shipping detail already stated on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers a Beauty Spot Cosmetic Tattoo service but the hero subtitle only mentions lip blush and powder brows.",
+    "category": "service_copy"
+  }
+]
