@@ -23,5 +23,10 @@
     "file": "blog/index.html",
     "reason": "Adding specific service terms and 'Varsity Lakes' to the blog index meta tags improves keyword relevance and local SEO for informational searches.",
     "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers a Beauty Spot Cosmetic Tattoo service but the hero subtitle only mentions lip blush and powder brows; adding beauty spot tattoos keeps the intro accurate.",
+    "category": "service_copy"
   }
 ]
