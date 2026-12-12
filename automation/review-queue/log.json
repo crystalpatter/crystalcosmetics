@@ -13,5 +13,15 @@
     "file": "index.html",
     "reason": "More specific CTA copy that sets clearer expectations about what the user will find on the linked page (pricing table and before/after gallery).",
     "category": "cta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Including the brand name 'Nude by Crystal' and more specific product categories in the meta title and description better represents the page content and improves search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding specific service terms and 'Varsity Lakes' to the blog index meta tags improves keyword relevance and local SEO for informational searches.",
+    "category": "meta_copy"
   }
 ]
