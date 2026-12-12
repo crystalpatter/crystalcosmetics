@@ -1,0 +1,22 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adds relevant keywords (cosmetic tattoo artist, trainer) to the About page title for better search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expands the meta description with service-specific keywords (lip blushing, Varsity Lakes) and a clear user intent signal.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adds product categories and the brand name 'Nude by Crystal' to the shop page title for improved search relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Append 'All levels welcome' (wording already used on the page's course card) to the meta description for a stronger search snippet.",
+    "category": "meta_copy"
+  }
+]
