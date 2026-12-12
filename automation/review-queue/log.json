@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adds relevant keywords (cosmetic tattoo artist, trainer) already present on the page to improve search visibility for the About page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expands the meta description with terms already on the page (lip blushing specialist, Varsity Lakes) to improve click-through from search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that sets clearer expectations about what the user will find on the linked page (pricing table and before/after gallery).",
+    "category": "cta_copy"
+  }
+]
