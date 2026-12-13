@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Including the brand name 'Nude by Crystal' and more product categories in the meta title/description improves search relevance and click-through for shop queries.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding 'Lip Blushing Courses' to the title tag and tightening the meta description to better match trainee search intent, using only wording already on the page.",
+    "category": "meta_copy"
   }
 ]
