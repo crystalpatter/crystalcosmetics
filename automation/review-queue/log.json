@@ -1,0 +1,27 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding location and specialty keywords to the About page title tag to improve search visibility for prospective clients.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description with service keywords and suburb to improve click-through from search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "The Shop page title is very generic; adding product categories and the Nude by Crystal brand name improves search relevance and click-through.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "More descriptive title/description with target service keywords to improve search visibility for the blog index.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that tells users they'll see before & after photos, which are shown on the linked page — may improve click-through.",
+    "category": "cta_copy"
+  }
+]
