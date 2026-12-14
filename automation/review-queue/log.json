@@ -18,5 +18,10 @@
     "file": "blog/index.html",
     "reason": "More descriptive title/description with target service keywords to improve search visibility for the blog index.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that tells users they'll see before & after photos, which are shown on the linked page — may improve click-through.",
+    "category": "cta_copy"
   }
 ]
