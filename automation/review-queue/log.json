@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "The Shop page title is very generic; adding product categories and the Nude by Crystal brand name improves search relevance and click-through.",
     "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "More descriptive title/description with target service keywords to improve search visibility for the blog index.",
+    "category": "meta_copy"
   }
 ]
