@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding 'Varsity Lakes' and 'lip blushing specialist' to the title and meta description improves local SEO specificity and matches wording already used on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Including the brand name 'Nude by Crystal' and product categories in the title/description improves search relevance and matches page content.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding specific service keywords to the blog index title and description helps capture long-tail search queries using wording already present on the page.",
+    "category": "meta_copy"
+  }
+]
