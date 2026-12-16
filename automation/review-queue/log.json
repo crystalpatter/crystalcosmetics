@@ -23,5 +23,10 @@
     "file": "shop/index.html",
     "reason": "Include the 'Nude by Crystal' brand name and fuller product terms already on the page to strengthen search relevance and CTR.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing the hero CTA to 'See Prices & Before/Afters' sets a clearer expectation of what the visitor will find, which may improve click-through.",
+    "category": "cta_copy"
   }
 ]
