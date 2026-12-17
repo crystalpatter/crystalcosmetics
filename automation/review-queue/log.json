@@ -13,5 +13,10 @@
     "file": "index.html",
     "reason": "Changing the hero CTA from 'See Prices & Results' to 'See Prices & Before/Afters' sets a clearer expectation of what the visitor will find, which may improve click-through.",
     "category": "cta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and product categories already on the page to the title tag for improved search relevance.",
+    "category": "meta_copy"
   }
 ]
