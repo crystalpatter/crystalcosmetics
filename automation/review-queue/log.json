@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "The existing meta title and description are short and miss key search terms (Varsity Lakes, lip blushing specialist, training); expanding them improves SEO relevance for local and service-specific queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding '1:1 Lip Blushing Course, Varsity Lakes' to the title and enriching the description with differentiating detail improves CTR for prospective trainees searching for lip tattooing courses.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing the hero CTA from 'See Prices & Results' to 'See Prices & Before/Afters' sets a clearer expectation of what the visitor will find, which may improve click-through.",
+    "category": "cta_copy"
+  }
+]
