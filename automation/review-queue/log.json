@@ -18,5 +18,10 @@
     "file": "blog/index.html",
     "reason": "Adding high-intent service keywords and location to blog index meta title and description for improved search visibility.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing 'Results' to 'Before/Afters' in the hero CTA better describes what the user will find at the pricing page and matches the 'Before & After' heading on that page.",
+    "category": "cta_copy"
   }
 ]
