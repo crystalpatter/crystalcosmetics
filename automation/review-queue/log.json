@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "The current title is very generic; the replacement uses 'Skincare, Lip Care & PMU Supplies' and 'Nude by Crystal', all terms already on the page, to better describe shop contents for search.",
     "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding high-intent service keywords and location to blog index meta title and description for improved search visibility.",
+    "category": "meta_copy"
   }
 ]
