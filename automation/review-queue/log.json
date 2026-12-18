@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "More descriptive title tag incorporating key terms ('Cosmetic Tattoo Artist & Trainer') already used on the page, improving search relevance for prospective clients and trainees.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanded meta description adds 'lip blushing specialist', 'Varsity Lakes' and a CTA, all terms already on the page, to improve CTR and local search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "The current title is very generic; the replacement uses 'Skincare, Lip Care & PMU Supplies' and 'Nude by Crystal', all terms already on the page, to better describe shop contents for search.",
+    "category": "meta_copy"
+  }
+]
