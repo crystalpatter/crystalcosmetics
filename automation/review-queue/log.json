@@ -1,0 +1,22 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Improve meta description to include 'before-&-after' and 'FAQs' for richer SERP snippet and better click-through on key search queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Add location keyword 'Varsity Lakes' and role 'Cosmetic Tattoo Artist' to the title tag for stronger local SEO relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Replace generic shop title with keyword-rich title mentioning product categories and the Nude by Crystal brand for improved search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers beauty spot tattoos but the hero subtitle only mentions lip blush and powder brows; this aligns the subtitle with the actual service list below.",
+    "category": "service_copy"
+  }
+]
