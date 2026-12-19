@@ -1,0 +1,22 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Leading with 'Cosmetic tattoo studio' adds a high-intent keyword to the meta description while keeping character count under 160.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adding 'Cosmetic Tattoo Artist' and 'Varsity Lakes' to the title tag improves search relevance for local and service queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adds 'lip blushing specialist' and 'Varsity Lakes' to the meta description using wording already on the page (role tags and hero text).",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now lists Beauty Spot Cosmetic Tattoo as a service with pricing, but the hero subtitle only mentions lip blush and powder brows — adding beauty spots keeps the subtitle accurate.",
+    "category": "service_copy"
+  }
+]
