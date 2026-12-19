@@ -1,0 +1,32 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding 'Cosmetic Tattoo Artist' and 'Varsity Lakes' to the title tag improves search relevance for key service and location terms.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description with 'lip blushing specialist' and 'Varsity Lakes' mirrors on-page copy and improves SERP click-through.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding 'lip tattooing masterclass' and 'All levels welcome' (both phrases used on the page) makes the meta description more descriptive and keyword-rich.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "More descriptive title and meta description using service terms already on the page, improving CTR and keyword relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the 'Nude by Crystal' brand name and fuller product terms already on the page to strengthen search relevance and CTR.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing the hero CTA to 'See Prices & Before/Afters' sets a clearer expectation of what the visitor will find, which may improve click-through.",
+    "category": "cta_copy"
+  }
+]
