@@ -1,0 +1,32 @@
+[
+  {
+    "file": "about.html",
+    "reason": "The existing meta title and description are short and miss key search terms (Varsity Lakes, lip blushing specialist, training); expanding them improves SEO relevance for local and service-specific queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding '1:1 Lip Blushing Course, Varsity Lakes' to the title and enriching the description with differentiating detail improves CTR for prospective trainees searching for lip tattooing courses.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing the hero CTA from 'See Prices & Results' to 'See Prices & Before/Afters' sets a clearer expectation of what the visitor will find, which may improve click-through.",
+    "category": "cta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and product categories already on the page to the title tag for improved search relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "The page now offers beauty spot cosmetic tattoos alongside lip blush and powder brows, but the hero subtitle only mentions two services; adding the third keeps the intro accurate.",
+    "category": "service_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "The Lashes & Brows card links to brow lamination (from $80 per schema data); 'From $25' appears to be carried over from facial waxing pricing and may mislead visitors expecting lash/brow service pricing.",
+    "category": "service_copy"
+  }
+]
