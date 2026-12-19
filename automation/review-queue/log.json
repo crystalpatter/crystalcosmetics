@@ -1,0 +1,22 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adding the key service terms and suburb to the About page title/description improves local SEO relevance for people researching the artist.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "services/cosmetic-tattooing.html",
+    "reason": "Aligns the CTA band wording with the studio's signature phrase used on the homepage and earlier on this same page, and clarifies the action is booking a consultation.",
+    "category": "cta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding 'Lip Blushing Courses' and 'Varsity Lakes' to the title tag improves relevance for prospective trainees searching for lip-specific training on the Gold Coast.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that tells visitors they'll see before-and-after photos, matching the actual page content and encouraging clicks.",
+    "category": "cta_copy"
+  }
+]
