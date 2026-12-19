@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "reason": "Adding the brand name and a price anchor to the meta description improves CTR and reinforces relevance for local search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Adding the specialisation and suburb to the title tag improves relevance for 'cosmetic tattoo artist Gold Coast / Varsity Lakes' queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expanding the meta description with key services, location and training adds searcher-relevant detail and may improve CTR.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Appending 'All levels welcome' (wording from the 1:1 course card on the same site) to reassure prospective trainees and improve relevance for beginner-focused searches.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Meta description now includes the brand name 'Nude by Crystal' and additional product categories already listed on the page, improving search relevance.",
+    "category": "meta_copy"
+  }
+]
