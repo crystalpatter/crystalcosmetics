@@ -18,5 +18,10 @@
     "file": "training/index.html",
     "reason": "Add '1:1 Lip Blushing Course' to the title and 'All levels welcome' to the description, both already stated on the page, to better target prospective trainees searching for lip tattooing courses.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Change hero CTA to 'Before/Afters' to set a clearer expectation matching the Before & After section on the services page, which may improve click-through.",
+    "category": "cta_copy"
   }
 ]
