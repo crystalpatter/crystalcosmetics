@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Title tag is very generic; adding the brand name 'Nude by Crystal' and product categories already on the page improves search relevance and click-through.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add '1:1 Lip Blushing Course' to the title and 'All levels welcome' to the description, both already stated on the page, to better target prospective trainees searching for lip tattooing courses.",
+    "category": "meta_copy"
   }
 ]
