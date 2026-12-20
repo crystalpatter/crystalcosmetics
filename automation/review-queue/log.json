@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "More descriptive title tag incorporating location and service keywords already present on the page for better search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expand the meta description with service-specific keywords and the unique selling point already used on the page, improving CTR for search.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Title tag is very generic; adding the brand name 'Nude by Crystal' and product categories already on the page improves search relevance and click-through.",
+    "category": "meta_copy"
+  }
+]
