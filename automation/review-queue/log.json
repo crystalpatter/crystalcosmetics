@@ -13,5 +13,15 @@
     "file": "index.html",
     "reason": "Change hero CTA label to 'See Prices & Before/Afters' which more accurately describes the linked section and may improve click-through by setting clearer expectations.",
     "category": "cta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Incorporates the 'Nude by Crystal' brand name and more specific product categories into the title and meta description, matching wording already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adds high-intent keywords 'lip blush' and 'Varsity Lakes' to the blog index title and meta description to improve search relevance for the studio's core services.",
+    "category": "meta_copy"
   }
 ]
