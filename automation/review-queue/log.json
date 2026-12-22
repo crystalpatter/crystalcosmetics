@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service-specific keywords already used on the page (lip blushing specialist, Varsity Lakes) to improve search visibility for the About page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add 'All levels welcome' (wording already used on the page's course card) to the meta description to reassure prospective trainees searching at beginner level.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that sets expectations for the before-and-after gallery on the destination page, which may improve click-through.",
+    "category": "cta_copy"
+  }
+]
