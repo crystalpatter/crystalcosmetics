@@ -13,5 +13,10 @@
     "file": "index.html",
     "reason": "More specific CTA copy that sets expectations for the before-and-after gallery on the destination page, which may improve click-through.",
     "category": "cta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Enrich the blog index meta title and description with specific topic keywords already present on the page to improve search discoverability.",
+    "category": "meta_copy"
   }
 ]
