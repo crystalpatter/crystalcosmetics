@@ -1,0 +1,27 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description to include key service terms (lip blushing, Varsity Lakes) for better search visibility, using wording already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and product categories in the meta title/description to improve search relevance, using wording from the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Add specific service terms to blog index meta title/description for improved organic discoverability, using wording already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add 'Lip Blushing Courses' to the title for better keyword targeting and tighten the description with a clearer structure and 'all levels welcome' phrase already used on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that tells visitors what they'll actually see (before & after photos), which may improve click-through on the hero section.",
+    "category": "cta_copy"
+  }
+]
