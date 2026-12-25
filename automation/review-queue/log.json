@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service keywords already on the page (lip blushing specialist, Varsity Lakes, one artist) to improve search visibility.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add 'Lip Blushing Courses' to title and refine description with phrasing already on the page (all levels welcome, lip tattooing masterclass) for better search targeting.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that tells visitors what they'll actually see (before & afters), matching the content on the destination page.",
+    "category": "cta_copy"
+  }
+]
