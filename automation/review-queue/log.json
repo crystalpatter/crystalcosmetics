@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service-specific keywords already used on the page (lip blushing specialist, Varsity Lakes) to improve search visibility for the About page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Append 'All levels welcome' (wording already on the homepage course card) to the meta description to address a common prospective-trainee concern directly in search results.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Change hero CTA label to 'See Prices & Before/Afters' to set a clearer expectation of what the visitor will find, reinforcing the before-and-after content on the destination page.",
+    "category": "cta_copy"
+  }
+]
