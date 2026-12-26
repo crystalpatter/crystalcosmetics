@@ -13,5 +13,15 @@
     "file": "index.html",
     "reason": "Change hero CTA label to 'See Prices & Before/Afters' to set a clearer expectation of what the visitor will find, reinforcing the before-and-after content on the destination page.",
     "category": "cta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adds the brand name 'Nude by Crystal' and richer product category keywords to the shop meta title and description, matching terminology already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Enriches the blog index meta with high-intent keywords (lip blushing, powder brows, Varsity Lakes) that match the existing blog post topics, helping the page rank for informational queries.",
+    "category": "meta_copy"
   }
 ]
