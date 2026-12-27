@@ -1,0 +1,27 @@
+[
+  {
+    "file": "about.html",
+    "reason": "The existing meta title and description are short and miss key location and service keywords already present on the page (Varsity Lakes, Nude by Crystal, lip blush specialist, trainer & mentor).",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "The blog meta title and description are generic; adding specific topics (lip blush, powder brows) and location (Varsity Lakes) improves click-through and search relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and Varsity Lakes to the shop page meta improves brand recognition and local search relevance using terms already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adds 'Lip Blushing Courses' to the title tag and 'All levels welcome' to the description, matching wording already on the page, to improve keyword coverage for training searches.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific hero CTA copy that sets clearer expectations about what the user will see on the pricing page, which includes before-and-after photos.",
+    "category": "cta_copy"
+  }
+]
