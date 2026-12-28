@@ -13,5 +13,15 @@
     "file": "blog/index.html",
     "reason": "Add specific topic keywords (lip blushing reviews, aftercare, Varsity Lakes) already present on the blog index page to improve search relevance.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding '1:1 Lip Blushing Course, Varsity Lakes' to the title and 'All levels welcome' to the description targets prospective trainees searching for specific course formats and signals inclusivity.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Changing 'Results' to 'Before/Afters' in the hero CTA sets a clearer expectation for what the visitor will see on click, which can improve click-through and reduce bounce.",
+    "category": "cta_copy"
   }
 ]
