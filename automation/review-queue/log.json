@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "The current meta title and description are thin and miss key search terms (lip blushing, Varsity Lakes, specialist); the replacement uses only wording already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Adding service-specific keywords (lip blushing, powder brows, Varsity Lakes) to the blog index meta title and description to improve search visibility, using only phrasing already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Adding the brand name 'Nude by Crystal' and richer product terms to the shop meta title/description, using wording already present on the page.",
+    "category": "meta_copy"
+  }
+]
