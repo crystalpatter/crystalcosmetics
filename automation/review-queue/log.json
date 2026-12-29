@@ -13,5 +13,15 @@
     "file": "shop/index.html",
     "reason": "Adding the brand name 'Nude by Crystal' and richer product terms to the shop meta title/description, using wording already present on the page.",
     "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Adding '1:1 Lip Blushing Course, Varsity Lakes' to the title and enriching the description with searcher-intent phrases (hands-on training, beginner to experienced PMU artists) targets prospective trainees more precisely.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Adding 'in Varsity Lakes' to the hero paragraph reinforces the studio location for local SEO without changing the tone or making a new claim.",
+    "category": "service_copy"
   }
 ]
