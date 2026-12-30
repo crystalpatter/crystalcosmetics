@@ -1,0 +1,27 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Adds the service keywords already present on the page ('Cosmetic tattoo artist', 'trainer') to the title tag for stronger search relevance.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "about.html",
+    "reason": "Expands the meta description with high-intent keywords ('lip blushing specialist', 'Varsity Lakes') and a CTA, using only terms already on the page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA copy that sets clearer expectations about the before-and-after gallery on the destination page, which may improve click-through.",
+    "category": "cta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add '1:1 Lip Blushing Courses' to the title and 'All levels welcome' to the description, using phrasing already on the page, to better target prospective trainees searching for lip tattooing courses.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and product categories in the title/description to match how the shop is presented on-page and improve search relevance.",
+    "category": "meta_copy"
+  }
+]
