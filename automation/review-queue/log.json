@@ -13,5 +13,15 @@
     "file": "index.html",
     "reason": "More specific CTA copy that sets clearer expectations about the before-and-after gallery on the destination page, which may improve click-through.",
     "category": "cta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add '1:1 Lip Blushing Courses' to the title and 'All levels welcome' to the description, using phrasing already on the page, to better target prospective trainees searching for lip tattooing courses.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and product categories in the title/description to match how the shop is presented on-page and improve search relevance.",
+    "category": "meta_copy"
   }
 ]
