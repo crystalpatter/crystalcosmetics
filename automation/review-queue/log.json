@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service-specific keywords already used on the page (lip blushing specialist, Varsity Lakes) to improve search visibility for the About page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Append 'All levels welcome' (wording already used on the page's course card) to the meta description to appeal to beginner searchers and use more of the available character limit.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "Change the hero CTA label to 'See Prices & Before/Afters' to set a clearer expectation of what the visitor will find on the linked page, which shows pricing and before & after photos.",
+    "category": "cta_copy"
+  }
+]
