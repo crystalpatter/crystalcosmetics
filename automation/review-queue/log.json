@@ -18,5 +18,10 @@
     "file": "blog/index.html",
     "reason": "Strengthen the blog index meta title and description with specific service terms (lip blush, powder brows, Varsity Lakes) already used on the page to improve organic CTR.",
     "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA that sets expectations — the pricing page includes before & after photos — and differentiates from the adjacent 'Book a Consultation' button.",
+    "category": "cta_copy"
   }
 ]
