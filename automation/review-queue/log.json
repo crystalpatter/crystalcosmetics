@@ -1,0 +1,17 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service keywords already on the page (lip blushing specialist, Varsity Lakes) to improve search visibility for prospective clients.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add '1:1 Lip Blushing Course' to the title and 'All levels welcome' to the description, both phrases already on the page, to better target trainee search queries.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and more descriptive keywords already present on the page to improve search click-through for the shop.",
+    "category": "meta_copy"
+  }
+]
