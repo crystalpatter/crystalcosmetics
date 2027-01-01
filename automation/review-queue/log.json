@@ -13,5 +13,10 @@
     "file": "shop/index.html",
     "reason": "Include the brand name 'Nude by Crystal' and more descriptive keywords already present on the page to improve search click-through for the shop.",
     "category": "meta_copy"
+  },
+  {
+    "file": "blog/index.html",
+    "reason": "Strengthen the blog index meta title and description with specific service terms (lip blush, powder brows, Varsity Lakes) already used on the page to improve organic CTR.",
+    "category": "meta_copy"
   }
 ]
