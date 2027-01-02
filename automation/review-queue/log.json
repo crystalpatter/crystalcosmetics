@@ -1,0 +1,22 @@
+[
+  {
+    "file": "about.html",
+    "reason": "Expand the meta title and description with service-specific keywords already used on the page (lip blushing specialist, Varsity Lakes) to improve search visibility for the About page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "shop/index.html",
+    "reason": "Include the brand name 'Nude by Crystal' and more descriptive keywords in the shop meta title and description to match how the brand is presented on-page.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "training/index.html",
+    "reason": "Add 'lip tattooing masterclass' (the actual course name used on the page) and 'All levels welcome' (wording from index.html course card) to the meta description for richer search snippets.",
+    "category": "meta_copy"
+  },
+  {
+    "file": "index.html",
+    "reason": "More specific CTA label that sets clearer expectations and may improve click-through to the pricing/results section.",
+    "category": "cta_copy"
+  }
+]
